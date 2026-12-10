@@ -3,7 +3,7 @@
  "package": "intbitset",
  "version": "1.0.0",
  "title": "مكتبة intbitset للغة APL",
- "description": "مكتبة intbitset للغة APL. كلمات عربية للغة APL تلف حزمة intbitset.",
+ "description": "مجموعات بتّية سريعة للأعداد بأسماء عربية: الإضافة والاتحاد.",
  "entry": "intbitset_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
